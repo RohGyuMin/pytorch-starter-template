@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+*.csv
+!submission.csv  # submission.csv는 결과 공유용으로 올리고 싶을 수도 있으니 선택사항이지만, 보통은 제외합니다. 일단 제외하고 필요하면 !로 예외처리하거나 설명하겠습니다. 여기서는 일반적으로 제외하는게 맞습니다.
+*.zip
+*.gz
+
+# Models
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Reports & Logs
+reports/
+logs/
+wandb/
+
+# Environment
+.env
+.venv
+env/
+venv/
+.idea/
+.vscode/
+*.local
