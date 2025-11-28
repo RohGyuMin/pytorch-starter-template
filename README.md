@@ -239,7 +239,7 @@ MIT License
 
 ## 👤 Author
 
-Your Name - [GitHub](https://github.com/yourusername)
+RohGyuMin - [GitHub](https://github.com/RohGyuMin)
 
 ## 🙏 Acknowledgments
 
